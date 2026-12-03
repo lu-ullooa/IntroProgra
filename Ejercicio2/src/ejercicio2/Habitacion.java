@@ -242,23 +242,24 @@ public class Habitacion {
             }
         }
 
-        double porcLibres = 0.0;
-        double porcOcupadas = 0.0;
-        double porcSucias = 0.0;
+        double porcentajeLibres = 0.0;
+        double porcentajeOcupadas = 0.0;
+        double porcentajeSucias = 0.0;
 
         if (totalHabitaciones > 0) {
-            porcLibres = (libres * 100.0) / totalHabitaciones;
-            porcOcupadas = (ocupadas * 100.0) / totalHabitaciones;
-            porcSucias = (sucias * 100.0) / totalHabitaciones;
+            porcentajeLibres = (libres * 100.0) / totalHabitaciones;
+            porcentajeOcupadas = (ocupadas * 100.0) / totalHabitaciones;
+            porcentajeSucias = (sucias * 100.0) / totalHabitaciones;
         }
 
         String resumen = "resumen general del hotel\n\n"
                 + "total habitaciones: " + totalHabitaciones + "\n"
-                + "libres (LIMPIA): " + libres + " (" + porcLibres + "%)\n"
-                + "ocupadas (OCUPADA): " + ocupadas + " (" + porcOcupadas + "%)\n"
-                + "sucias (SUCIA): " + sucias + " (" + porcSucias + "%)\n\n"
+                + "libres (LIMPIA): " + libres + " (" + porcentajeLibres + "%)\n"
+                + "ocupadas (OCUPADA): " + ocupadas + " (" + porcentajeOcupadas + "%)\n"
+                + "sucias (SUCIA): " + sucias + " (" + porcentajeSucias + "%)\n\n"
                 + "ganancia actual (habitaciones ocupadas): $" + gananciaActual;
 
         JOptionPane.showMessageDialog(null, resumen);
     }
 }
+
